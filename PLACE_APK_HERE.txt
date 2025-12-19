@@ -1,0 +1,10 @@
+# Place APK Here
+
+To enable the download functionality on your website, place your `app-debug.apk` file in this directory.
+
+## Quick Command:
+```powershell
+Copy-Item "android\app\build\outputs\apk\debug\app-debug.apk" -Destination "www\app-debug.apk"
+```
+
+See APK_DOWNLOAD_README.md for full instructions.
